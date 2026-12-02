@@ -38,7 +38,7 @@ nav {
     gap: 30px;
 }
 
-button {
+.head button {
     display: flex;
     gap: 200px;
     padding-block: 15px;
@@ -47,7 +47,81 @@ button {
     background-color: white;
     align-items: center;
     padding-inline: 20px;
+    font-style: italic;
 }
-span{
+
+span {
     font-weight: 300;
+}
+
+.hero {
+    display: flex;
+    gap: 30px;
+}
+
+.txt {
+    display: flex;
+    flex-direction: column;
+    gap: 34px;
+    flex: 3;
+}
+
+.imgs {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.imgs div {
+    border-radius: 50%;
+    border: 1px solid #00000033;
+    padding: 5px;
+    padding-left: 23px;
+}
+
+.imgs div img {
+    width: 70px;
+    height: 70px;
+}
+
+.txt button {
+    background-color: #FB5014;
+    padding-block: 16px;
+    padding-inline: 20px;
+    font-size: 1rem;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    max-width: 300px;
+}
+
+.span {
+    display: inline-block;
+    color: rgb(0, 170, 255);
+    font-weight: 800;
+}
+
+.span1{
+    display: inline-block;
+    color: orangered;
+    font-weight: 800;
+}
+
+h1 {
+    font-size: 5rem;
+}
+
+
+
+.shoe {
+    width: 560px;
+    height: 360px;
+    flex: 5;
+    margin-top: -60px;
+}
+
+section {
+    margin-top: 140px;
+    margin-bottom: 120px;
 }
