@@ -96,13 +96,24 @@ span {
     max-width: 300px;
 }
 
+.txt .b1{
+    background-color:#2C77B9;
+    padding-block: 16px;
+    padding-inline: 20px;
+    font-size: 1rem;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    max-width: 300px; 
+}
+
 .span {
     display: inline-block;
     color: rgb(0, 170, 255);
     font-weight: 800;
 }
 
-.span1{
+.span1 {
     display: inline-block;
     color: orangered;
     font-weight: 800;
@@ -116,7 +127,6 @@ h1 {
 
 .shoe {
     width: 560px;
-    height: 360px;
     flex: 5;
     margin-top: -60px;
 }
